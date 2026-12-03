@@ -1,27 +1,75 @@
+# ==============================
 # Visual Studio
+# ==============================
 .vs/
 **/.vs/
+*.suo
+*.user
+*.VC.db
+*.VC.VC.opendb
+
+# Visual Studio Build
 x64/
 **/x64/
+x86/
+**/x86/
 Debug/
 **/Debug/
 Release/
 **/Release/
 
-# VS Code
-tasks.json
-
-# Visual Studio project files
+# Visual Studio Project Files
 *.sln
 *.slnx
 *.vcxproj
 *.vcxproj.filters
 *.vcxproj.user
 
-# Executable files
-*.exe
+# ==============================
+# VS Code
+# ==============================
+.vscode/*
+!.vscode/extensions.json
 
-# Object / compiled files
+# ==============================
+# CMake
+# ==============================
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+build/
+cmake-build-*/
+
+# ==============================
+# Compiled Files
+# ==============================
+*.exe
+*.out
+*.o
 *.obj
 *.pdb
 *.ilk
+*.dll
+*.so
+*.a
+*.lib
+
+# ==============================
+# Temporary Files
+# ==============================
+*.tmp
+*.temp
+*.bak
+*~
+
+# ==============================
+# Dropbox
+# ==============================
+*.com.dropbox.attrs
+
+# ==============================
+# Operating System
+# ==============================
+.DS_Store
+Thumbs.db
+desktop.ini
